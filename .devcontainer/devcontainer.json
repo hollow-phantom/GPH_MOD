@@ -1,0 +1,7 @@
+{
+	"name": "GPH_MOD",
+  "build": {
+	  "dockerfile": "Dockerfile"
+   },
+  "remoteUser": "node"
+}
